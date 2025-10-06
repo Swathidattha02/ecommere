@@ -1,0 +1,24 @@
+.formsec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    background-color: black;
+}
+.formdiv{
+    width: 15rem;
+    height: 2rem;
+
+}
+.subbutton{
+    width: 8rem;
+    height: 3rem;
+    background-color: blue;
+    color: white;
+  
+}
+.formdiv h1{
+    color: white;
+   
+}
